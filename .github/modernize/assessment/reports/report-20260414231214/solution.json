@@ -1,0 +1,8 @@
+{
+  "hardcoded-ip-address": "bare/remote-communication/hardcode-ip",
+  "CWE-259": "scan-and-resolve-cwe-vulnerabilities",
+  "CWE-321": "scan-and-resolve-cwe-vulnerabilities",
+  "CWE-798": "scan-and-resolve-cwe-vulnerabilities",
+  "CWE-434": "scan-and-resolve-cwe-vulnerabilities",
+  "CVE-2025-59952": "scan-and-resolve-cve-vulnerabilities"
+}

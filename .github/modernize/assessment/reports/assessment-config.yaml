@@ -1,0 +1,13 @@
+assessmentDomains:
+  - cloud-readiness
+  - security
+analysisCoverage: issue-only
+targetRuntime: ''
+targetComputeServices:
+  - azure-appservice
+  - azure-aks
+  - azure-container-apps
+targetOS:
+  - linux
+  - windows
+enableContainerization: false

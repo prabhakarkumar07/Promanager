@@ -1,0 +1,984 @@
+2026-04-17 03:42:43 [restartedMain] INFO  [] [] com.promanage.PromanageApplication - Starting PromanageApplication using Java 21.0.7 with PID 24952 (D:\SpringBoot\ProManage\target\classes started by dell in D:\SpringBoot\ProManage)
+2026-04-17 03:42:43 [restartedMain] INFO  [] [] com.promanage.PromanageApplication - The following 1 profile is active: "dev"
+2026-04-17 03:42:43 [restartedMain] INFO  [] [] o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-04-17 03:42:43 [restartedMain] INFO  [] [] o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-04-17 03:42:46 [restartedMain] INFO  [] [] o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-17 03:42:46 [restartedMain] INFO  [] [] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-17 03:42:47 [restartedMain] INFO  [] [] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 371 ms. Found 13 JPA repository interfaces.
+2026-04-17 03:42:48 [restartedMain] WARN  [] [] o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'cacheConfig' of type [com.promanage.config.cache.CacheConfig$$SpringCGLIB$$0] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [meterRegistryPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-04-17 03:42:48 [restartedMain] INFO  [] [] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-04-17 03:42:48 [restartedMain] INFO  [] [] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-04-17 03:42:48 [restartedMain] INFO  [] [] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.26]
+2026-04-17 03:42:48 [restartedMain] INFO  [] [] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-04-17 03:42:48 [restartedMain] INFO  [] [] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 4934 ms
+2026-04-17 03:42:49 [restartedMain] INFO  [] [] o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-17 03:42:49 [restartedMain] INFO  [] [] org.hibernate.Version - HHH000412: Hibernate ORM core version 6.5.2.Final
+2026-04-17 03:42:49 [restartedMain] INFO  [] [] o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-04-17 03:42:49 [restartedMain] INFO  [] [] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-17 03:42:49 [restartedMain] INFO  [] [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-04-17 03:42:50 [restartedMain] INFO  [] [] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@77984c27
+2026-04-17 03:42:50 [restartedMain] INFO  [] [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-04-17 03:42:51 [restartedMain] INFO  [] [] o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-17 03:42:51 [restartedMain] INFO  [] [] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-17 03:42:52 [restartedMain] INFO  [] [] o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-04-17 03:42:53 [restartedMain] INFO  [] [] org.redisson.Version - Redisson 3.27.2
+2026-04-17 03:42:53 [redisson-netty-1-4] INFO  [] [] o.r.connection.ConnectionsHolder - 1 connections initialized for 127.0.0.1/127.0.0.1:6379
+2026-04-17 03:42:53 [redisson-netty-1-19] INFO  [] [] o.r.connection.ConnectionsHolder - 24 connections initialized for 127.0.0.1/127.0.0.1:6379
+2026-04-17 03:42:57 [restartedMain] INFO  [] [] o.s.b.a.e.web.EndpointLinksResolver - Exposing 4 endpoints beneath base path '/actuator'
+2026-04-17 03:42:58 [restartedMain] INFO  [] [] o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2026-04-17 03:42:58 [restartedMain] INFO  [] [] o.a.k.c.admin.AdminClientConfig - AdminClientConfig values: 
+	auto.include.jmx.reporter = true
+	bootstrap.controllers = []
+	bootstrap.servers = [localhost:9092]
+	client.dns.lookup = use_all_dns_ips
+	client.id = promanage-admin-0
+	connections.max.idle.ms = 300000
+	default.api.timeout.ms = 60000
+	enable.metrics.push = true
+	metadata.max.age.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retries = 2147483647
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+
+2026-04-17 03:42:59 [restartedMain] INFO  [] [] o.a.kafka.common.utils.AppInfoParser - Kafka version: 3.7.1
+2026-04-17 03:42:59 [restartedMain] INFO  [] [] o.a.kafka.common.utils.AppInfoParser - Kafka commitId: e2494e6ffb89f828
+2026-04-17 03:42:59 [restartedMain] INFO  [] [] o.a.kafka.common.utils.AppInfoParser - Kafka startTimeMs: 1776377579004
+2026-04-17 03:42:59 [kafka-admin-client-thread | promanage-admin-0] INFO  [] [] o.a.kafka.common.utils.AppInfoParser - App info kafka.admin.client for promanage-admin-0 unregistered
+2026-04-17 03:42:59 [kafka-admin-client-thread | promanage-admin-0] INFO  [] [] o.a.kafka.common.metrics.Metrics - Metrics scheduler closed
+2026-04-17 03:42:59 [kafka-admin-client-thread | promanage-admin-0] INFO  [] [] o.a.kafka.common.metrics.Metrics - Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2026-04-17 03:42:59 [kafka-admin-client-thread | promanage-admin-0] INFO  [] [] o.a.kafka.common.metrics.Metrics - Metrics reporters closed
+2026-04-17 03:42:59 [restartedMain] INFO  [] [] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-04-17 03:42:59 [restartedMain] INFO  [] [] o.a.k.c.consumer.ConsumerConfig - ConsumerConfig values: 
+	allow.auto.create.topics = true
+	auto.commit.interval.ms = 5000
+	auto.include.jmx.reporter = true
+	auto.offset.reset = earliest
+	bootstrap.servers = [localhost:9092]
+	check.crcs = true
+	client.dns.lookup = use_all_dns_ips
+	client.id = consumer-notification-group-1
+	client.rack = 
+	connections.max.idle.ms = 540000
+	default.api.timeout.ms = 60000
+	enable.auto.commit = false
+	enable.metrics.push = true
+	exclude.internal.topics = true
+	fetch.max.bytes = 52428800
+	fetch.max.wait.ms = 500
+	fetch.min.bytes = 1
+	group.id = notification-group
+	group.instance.id = null
+	group.protocol = classic
+	group.remote.assignor = null
+	heartbeat.interval.ms = 3000
+	interceptor.classes = []
+	internal.leave.group.on.close = true
+	internal.throw.on.fetch.stable.offset.unsupported = false
+	isolation.level = read_uncommitted
+	key.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+	max.partition.fetch.bytes = 1048576
+	max.poll.interval.ms = 300000
+	max.poll.records = 500
+	metadata.max.age.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partition.assignment.strategy = [class org.apache.kafka.clients.consumer.RangeAssignor, class org.apache.kafka.clients.consumer.CooperativeStickyAssignor]
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	session.timeout.ms = 45000
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	value.deserializer = class org.springframework.kafka.support.serializer.JsonDeserializer
+
+2026-04-17 03:42:59 [restartedMain] INFO  [] [] o.a.k.c.t.i.KafkaMetricsCollector - initializing Kafka metrics collector
+2026-04-17 03:42:59 [restartedMain] INFO  [] [] o.a.kafka.common.utils.AppInfoParser - Kafka version: 3.7.1
+2026-04-17 03:42:59 [restartedMain] INFO  [] [] o.a.kafka.common.utils.AppInfoParser - Kafka commitId: e2494e6ffb89f828
+2026-04-17 03:42:59 [restartedMain] INFO  [] [] o.a.kafka.common.utils.AppInfoParser - Kafka startTimeMs: 1776377579733
+2026-04-17 03:42:59 [restartedMain] INFO  [] [] o.a.k.c.c.i.LegacyKafkaConsumer - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Subscribed to topic(s): issue-events
+2026-04-17 03:42:59 [restartedMain] INFO  [] [] o.a.k.c.consumer.ConsumerConfig - ConsumerConfig values: 
+	allow.auto.create.topics = true
+	auto.commit.interval.ms = 5000
+	auto.include.jmx.reporter = true
+	auto.offset.reset = earliest
+	bootstrap.servers = [localhost:9092]
+	check.crcs = true
+	client.dns.lookup = use_all_dns_ips
+	client.id = consumer-email-group-2
+	client.rack = 
+	connections.max.idle.ms = 540000
+	default.api.timeout.ms = 60000
+	enable.auto.commit = false
+	enable.metrics.push = true
+	exclude.internal.topics = true
+	fetch.max.bytes = 52428800
+	fetch.max.wait.ms = 500
+	fetch.min.bytes = 1
+	group.id = email-group
+	group.instance.id = null
+	group.protocol = classic
+	group.remote.assignor = null
+	heartbeat.interval.ms = 3000
+	interceptor.classes = []
+	internal.leave.group.on.close = true
+	internal.throw.on.fetch.stable.offset.unsupported = false
+	isolation.level = read_uncommitted
+	key.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+	max.partition.fetch.bytes = 1048576
+	max.poll.interval.ms = 300000
+	max.poll.records = 500
+	metadata.max.age.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partition.assignment.strategy = [class org.apache.kafka.clients.consumer.RangeAssignor, class org.apache.kafka.clients.consumer.CooperativeStickyAssignor]
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	session.timeout.ms = 45000
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	value.deserializer = class org.springframework.kafka.support.serializer.JsonDeserializer
+
+2026-04-17 03:42:59 [restartedMain] INFO  [] [] o.a.k.c.t.i.KafkaMetricsCollector - initializing Kafka metrics collector
+2026-04-17 03:42:59 [restartedMain] INFO  [] [] o.a.kafka.common.utils.AppInfoParser - Kafka version: 3.7.1
+2026-04-17 03:42:59 [restartedMain] INFO  [] [] o.a.kafka.common.utils.AppInfoParser - Kafka commitId: e2494e6ffb89f828
+2026-04-17 03:42:59 [restartedMain] INFO  [] [] o.a.kafka.common.utils.AppInfoParser - Kafka startTimeMs: 1776377579786
+2026-04-17 03:42:59 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] org.apache.kafka.clients.Metadata - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Cluster ID: 5L6g3nShT-eMCtK--X86sw
+2026-04-17 03:42:59 [restartedMain] INFO  [] [] o.a.k.c.c.i.LegacyKafkaConsumer - [Consumer clientId=consumer-email-group-2, groupId=email-group] Subscribed to topic(s): email-send
+2026-04-17 03:42:59 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 03:42:59 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] (Re-)joining group
+2026-04-17 03:42:59 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] org.apache.kafka.clients.Metadata - [Consumer clientId=consumer-email-group-2, groupId=email-group] Cluster ID: 5L6g3nShT-eMCtK--X86sw
+2026-04-17 03:42:59 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 03:42:59 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] (Re-)joining group
+2026-04-17 03:42:59 [restartedMain] INFO  [] [] com.promanage.PromanageApplication - Started PromanageApplication in 16.696 seconds (process running for 17.747)
+2026-04-17 03:42:59 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Request joining group due to: need to re-join with the given member-id: consumer-email-group-2-70f7fa51-7420-4eca-97e8-22fba674add5
+2026-04-17 03:42:59 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Request joining group due to: need to re-join with the given member-id: consumer-notification-group-1-46a1dec7-843f-4f1a-9a20-20c39b3e77cb
+2026-04-17 03:42:59 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] (Re-)joining group
+2026-04-17 03:42:59 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] (Re-)joining group
+2026-04-17 03:42:59 [restartedMain] INFO  [] [] com.promanage.config.DataLoader - Data already seeded, skipping.
+2026-04-17 03:43:00 [RMI TCP Connection(4)-127.0.0.1] INFO  [] [] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-17 03:43:00 [RMI TCP Connection(4)-127.0.0.1] INFO  [] [] o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-04-17 03:43:00 [RMI TCP Connection(4)-127.0.0.1] INFO  [] [] o.s.web.servlet.DispatcherServlet - Completed initialization in 3 ms
+2026-04-17 03:43:02 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Successfully joined group with generation Generation{generationId=27, memberId='consumer-email-group-2-70f7fa51-7420-4eca-97e8-22fba674add5', protocol='range'}
+2026-04-17 03:43:02 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Successfully joined group with generation Generation{generationId=13, memberId='consumer-notification-group-1-46a1dec7-843f-4f1a-9a20-20c39b3e77cb', protocol='range'}
+2026-04-17 03:43:02 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Finished assignment for group at generation 13: {consumer-notification-group-1-46a1dec7-843f-4f1a-9a20-20c39b3e77cb=Assignment(partitions=[issue-events-0, issue-events-1, issue-events-2, issue-events-3, issue-events-4, issue-events-5])}
+2026-04-17 03:43:02 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Finished assignment for group at generation 27: {consumer-email-group-2-70f7fa51-7420-4eca-97e8-22fba674add5=Assignment(partitions=[email-send-0, email-send-1, email-send-2])}
+2026-04-17 03:43:02 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Successfully synced group in generation Generation{generationId=13, memberId='consumer-notification-group-1-46a1dec7-843f-4f1a-9a20-20c39b3e77cb', protocol='range'}
+2026-04-17 03:43:02 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Successfully synced group in generation Generation{generationId=27, memberId='consumer-email-group-2-70f7fa51-7420-4eca-97e8-22fba674add5', protocol='range'}
+2026-04-17 03:43:02 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Notifying assignor about the new Assignment(partitions=[issue-events-0, issue-events-1, issue-events-2, issue-events-3, issue-events-4, issue-events-5])
+2026-04-17 03:43:02 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Notifying assignor about the new Assignment(partitions=[email-send-0, email-send-1, email-send-2])
+2026-04-17 03:43:02 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerRebalanceListenerInvoker - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Adding newly assigned partitions: issue-events-0, issue-events-1, issue-events-2, issue-events-3, issue-events-4, issue-events-5
+2026-04-17 03:43:02 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerRebalanceListenerInvoker - [Consumer clientId=consumer-email-group-2, groupId=email-group] Adding newly assigned partitions: email-send-0, email-send-1, email-send-2
+2026-04-17 03:43:02 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Found no committed offset for partition issue-events-2
+2026-04-17 03:43:02 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Found no committed offset for partition email-send-0
+2026-04-17 03:43:02 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Found no committed offset for partition issue-events-1
+2026-04-17 03:43:02 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Found no committed offset for partition issue-events-0
+2026-04-17 03:43:02 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Found no committed offset for partition issue-events-5
+2026-04-17 03:43:02 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Found no committed offset for partition issue-events-4
+2026-04-17 03:43:02 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Found no committed offset for partition issue-events-3
+2026-04-17 03:43:02 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.internals.ConsumerUtils - Setting offset for partition email-send-2 to the committed offset FetchPosition{offset=4, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:9092 (id: 1 rack: null)], epoch=0}}
+2026-04-17 03:43:02 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.internals.ConsumerUtils - Setting offset for partition email-send-1 to the committed offset FetchPosition{offset=1, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:9092 (id: 1 rack: null)], epoch=0}}
+2026-04-17 03:43:02 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.SubscriptionState - [Consumer clientId=consumer-email-group-2, groupId=email-group] Resetting offset for partition email-send-0 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:9092 (id: 1 rack: null)], epoch=0}}.
+2026-04-17 03:43:02 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.SubscriptionState - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Resetting offset for partition issue-events-2 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:9092 (id: 1 rack: null)], epoch=0}}.
+2026-04-17 03:43:02 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.SubscriptionState - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Resetting offset for partition issue-events-1 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:9092 (id: 1 rack: null)], epoch=0}}.
+2026-04-17 03:43:02 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.SubscriptionState - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Resetting offset for partition issue-events-0 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:9092 (id: 1 rack: null)], epoch=0}}.
+2026-04-17 03:43:02 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.SubscriptionState - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Resetting offset for partition issue-events-5 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:9092 (id: 1 rack: null)], epoch=0}}.
+2026-04-17 03:43:02 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.SubscriptionState - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Resetting offset for partition issue-events-4 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:9092 (id: 1 rack: null)], epoch=0}}.
+2026-04-17 03:43:02 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.SubscriptionState - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Resetting offset for partition issue-events-3 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:9092 (id: 1 rack: null)], epoch=0}}.
+2026-04-17 03:43:02 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.s.k.l.KafkaMessageListenerContainer - email-group: partitions assigned: [email-send-0, email-send-1, email-send-2]
+2026-04-17 03:43:02 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.s.k.l.KafkaMessageListenerContainer - notification-group: partitions assigned: [issue-events-0, issue-events-1, issue-events-2, issue-events-3, issue-events-4, issue-events-5]
+2026-04-17 03:44:00 [http-nio-8080-exec-3] INFO  [69f89bc8-049c-45a5-90f4-26ad35a58d0f] [] c.p.service.impl.AuthServiceImpl - User logged in: admin@acme.com in tenant acme
+2026-04-17 03:44:24 [http-nio-8080-exec-6] INFO  [69f89bc8-049c-45a5-90f4-26ad35a58d0f] [] o.a.k.c.producer.ProducerConfig - ProducerConfig values: 
+	acks = -1
+	auto.include.jmx.reporter = true
+	batch.size = 16384
+	bootstrap.servers = [localhost:9092]
+	buffer.memory = 33554432
+	client.dns.lookup = use_all_dns_ips
+	client.id = promanage-producer-1
+	compression.type = none
+	connections.max.idle.ms = 540000
+	delivery.timeout.ms = 120000
+	enable.idempotence = true
+	enable.metrics.push = true
+	interceptor.classes = []
+	key.serializer = class org.apache.kafka.common.serialization.StringSerializer
+	linger.ms = 0
+	max.block.ms = 60000
+	max.in.flight.requests.per.connection = 5
+	max.request.size = 1048576
+	metadata.max.age.ms = 300000
+	metadata.max.idle.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partitioner.adaptive.partitioning.enable = true
+	partitioner.availability.timeout.ms = 0
+	partitioner.class = null
+	partitioner.ignore.keys = false
+	receive.buffer.bytes = 32768
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retries = 3
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	transaction.timeout.ms = 60000
+	transactional.id = null
+	value.serializer = class org.springframework.kafka.support.serializer.JsonSerializer
+
+2026-04-17 03:44:24 [http-nio-8080-exec-6] INFO  [69f89bc8-049c-45a5-90f4-26ad35a58d0f] [] o.a.k.c.t.i.KafkaMetricsCollector - initializing Kafka metrics collector
+2026-04-17 03:44:24 [http-nio-8080-exec-6] INFO  [69f89bc8-049c-45a5-90f4-26ad35a58d0f] [] o.a.k.clients.producer.KafkaProducer - [Producer clientId=promanage-producer-1] Instantiated an idempotent producer.
+2026-04-17 03:44:24 [http-nio-8080-exec-6] INFO  [69f89bc8-049c-45a5-90f4-26ad35a58d0f] [] o.a.kafka.common.utils.AppInfoParser - Kafka version: 3.7.1
+2026-04-17 03:44:24 [http-nio-8080-exec-6] INFO  [69f89bc8-049c-45a5-90f4-26ad35a58d0f] [] o.a.kafka.common.utils.AppInfoParser - Kafka commitId: e2494e6ffb89f828
+2026-04-17 03:44:24 [http-nio-8080-exec-6] INFO  [69f89bc8-049c-45a5-90f4-26ad35a58d0f] [] o.a.kafka.common.utils.AppInfoParser - Kafka startTimeMs: 1776377664248
+2026-04-17 03:44:24 [kafka-producer-network-thread | promanage-producer-1] INFO  [] [] org.apache.kafka.clients.Metadata - [Producer clientId=promanage-producer-1] Cluster ID: 5L6g3nShT-eMCtK--X86sw
+2026-04-17 03:44:24 [kafka-producer-network-thread | promanage-producer-1] INFO  [] [] o.a.k.c.p.i.TransactionManager - [Producer clientId=promanage-producer-1] ProducerId set to 5 with epoch 0
+2026-04-17 03:44:24 [http-nio-8080-exec-6] INFO  [69f89bc8-049c-45a5-90f4-26ad35a58d0f] [] c.p.service.impl.IssueServiceImpl - Issue created: DEMO-1 by 9b343f59-d00d-467a-8c00-02e0dc11e01a
+2026-04-17 03:44:31 [http-nio-8080-exec-7] WARN  [69f89bc8-049c-45a5-90f4-26ad35a58d0f] [] c.promanage.filter.RateLimitFilter - Rate limit exceeded for key: user:eyJhbGciOiJIUzM4NCJ9.eyJqdGkiOiJj
+2026-04-17 03:44:35 [http-nio-8080-exec-2] WARN  [69f89bc8-049c-45a5-90f4-26ad35a58d0f] [] c.promanage.filter.RateLimitFilter - Rate limit exceeded for key: user:eyJhbGciOiJIUzM4NCJ9.eyJqdGkiOiJj
+2026-04-17 03:44:35 [http-nio-8080-exec-10] WARN  [69f89bc8-049c-45a5-90f4-26ad35a58d0f] [] c.promanage.filter.RateLimitFilter - Rate limit exceeded for key: user:eyJhbGciOiJIUzM4NCJ9.eyJqdGkiOiJj
+2026-04-17 03:44:38 [http-nio-8080-exec-9] WARN  [69f89bc8-049c-45a5-90f4-26ad35a58d0f] [] c.promanage.filter.RateLimitFilter - Rate limit exceeded for key: user:eyJhbGciOiJIUzM4NCJ9.eyJqdGkiOiJj
+2026-04-17 03:44:38 [http-nio-8080-exec-5] WARN  [69f89bc8-049c-45a5-90f4-26ad35a58d0f] [] c.promanage.filter.RateLimitFilter - Rate limit exceeded for key: user:eyJhbGciOiJIUzM4NCJ9.eyJqdGkiOiJj
+2026-04-17 03:44:53 [http-nio-8080-exec-1] INFO  [69f89bc8-049c-45a5-90f4-26ad35a58d0f] [] c.p.service.impl.AuthServiceImpl - User logged in: dev@acme.com in tenant acme
+2026-04-17 03:46:02 [http-nio-8080-exec-9] INFO  [69f89bc8-049c-45a5-90f4-26ad35a58d0f] [] c.p.s.impl.AttachmentServiceImpl - Attachment uploaded: tenants/69f89bc8-049c-45a5-90f4-26ad35a58d0f/issues/4fe3a666-fd9e-4a51-a2e2-58e7df692c7e/d46f215d-e571-4027-ae6e-6a56ca05b596.png for issue 4fe3a666-fd9e-4a51-a2e2-58e7df692c7e
+2026-04-17 03:51:59 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Node -1 disconnected.
+2026-04-17 03:52:00 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Node -1 disconnected.
+2026-04-17 03:53:24 [kafka-producer-network-thread | promanage-producer-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Node -1 disconnected.
+2026-04-17 03:58:08 [http-nio-8080-exec-7] INFO  [69f89bc8-049c-45a5-90f4-26ad35a58d0f] [] c.p.service.impl.AuthServiceImpl - User logged in: admin@acme.com in tenant acme
+2026-04-17 03:58:54 [http-nio-8080-exec-2] INFO  [69f89bc8-049c-45a5-90f4-26ad35a58d0f] [] c.p.service.impl.IssueServiceImpl - Issue created: DEMO-2 by 9b343f59-d00d-467a-8c00-02e0dc11e01a
+2026-04-17 04:01:59 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Node -1 disconnected.
+2026-04-17 04:02:00 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Node -1 disconnected.
+2026-04-17 04:03:24 [kafka-producer-network-thread | promanage-producer-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Node -1 disconnected.
+2026-04-17 09:41:24 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Node 2147483646 disconnected.
+2026-04-17 09:41:24 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Node 2147483646 disconnected.
+2026-04-17 09:41:24 [kafka-coordinator-heartbeat-thread | notification-group] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Group coordinator localhost:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: true. Rediscovery will be attempted.
+2026-04-17 09:41:24 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 09:41:24 [kafka-coordinator-heartbeat-thread | email-group] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Group coordinator localhost:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: true. Rediscovery will be attempted.
+2026-04-17 09:41:25 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 09:58:35 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Node 2147483646 disconnected.
+2026-04-17 09:58:35 [kafka-coordinator-heartbeat-thread | notification-group] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Group coordinator localhost:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: session timed out without receiving a heartbeat response. isDisconnected: false. Rediscovery will be attempted.
+2026-04-17 09:58:35 [kafka-coordinator-heartbeat-thread | notification-group] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Requesting disconnect from last known coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 09:58:35 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Node 2147483646 disconnected.
+2026-04-17 09:58:35 [kafka-coordinator-heartbeat-thread | email-group] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Group coordinator localhost:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: true. Rediscovery will be attempted.
+2026-04-17 09:58:36 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 09:58:36 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 09:58:38 [HikariPool-1 housekeeper] WARN  [] [] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=5h47m13s351ms556µs400ns).
+2026-04-17 09:58:39 [kafka-producer-network-thread | promanage-producer-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Node 1 disconnected.
+2026-04-17 14:24:38 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Node 2147483646 disconnected.
+2026-04-17 14:24:38 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Disconnecting from node 1 due to request timeout.
+2026-04-17 14:24:38 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Cancelled in-flight FETCH request with correlation id 4139 due to node 1 being disconnected (elapsed time since creation: 15958071ms, elapsed time since send: 15958070ms, request timeout: 30000ms)
+2026-04-17 14:24:38 [kafka-coordinator-heartbeat-thread | notification-group] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Group coordinator localhost:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: true. Rediscovery will be attempted.
+2026-04-17 14:24:38 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Node 2147483646 disconnected.
+2026-04-17 14:24:38 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Disconnecting from node 1 due to request timeout.
+2026-04-17 14:24:38 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Cancelled in-flight FETCH request with correlation id 4139 due to node 1 being disconnected (elapsed time since creation: 15958162ms, elapsed time since send: 15958162ms, request timeout: 30000ms)
+2026-04-17 14:24:38 [kafka-coordinator-heartbeat-thread | email-group] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Group coordinator localhost:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: true. Rediscovery will be attempted.
+2026-04-17 14:24:38 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.clients.FetchSessionHandler - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Error sending fetch request (sessionId=1168865714, epoch=3530) to node 1:
+org.apache.kafka.common.errors.DisconnectException: null
+2026-04-17 14:24:38 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.clients.FetchSessionHandler - [Consumer clientId=consumer-email-group-2, groupId=email-group] Error sending fetch request (sessionId=953761861, epoch=3533) to node 1:
+org.apache.kafka.common.errors.DisconnectException: null
+2026-04-17 14:24:38 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 14:24:38 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 14:24:38 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 19:46:36 [kafka-coordinator-heartbeat-thread | email-group] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Node 1 disconnected.
+2026-04-17 19:46:36 [kafka-coordinator-heartbeat-thread | notification-group] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Node 1 disconnected.
+2026-04-17 19:46:36 [kafka-coordinator-heartbeat-thread | email-group] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Cancelled in-flight FETCH request with correlation id 4171 due to node 1 being disconnected (elapsed time since creation: 19306655ms, elapsed time since send: 19306654ms, request timeout: 30000ms)
+2026-04-17 19:46:36 [kafka-coordinator-heartbeat-thread | notification-group] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Cancelled in-flight FETCH request with correlation id 4172 due to node 1 being disconnected (elapsed time since creation: 19306740ms, elapsed time since send: 19306740ms, request timeout: 30000ms)
+2026-04-17 19:46:36 [kafka-coordinator-heartbeat-thread | email-group] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Cancelled in-flight METADATA request with correlation id 4173 due to node 1 being disconnected (elapsed time since creation: 0ms, elapsed time since send: 0ms, request timeout: 30000ms)
+2026-04-17 19:46:36 [kafka-coordinator-heartbeat-thread | email-group] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Disconnecting from node 2147483646 due to request timeout.
+2026-04-17 19:46:36 [kafka-coordinator-heartbeat-thread | email-group] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Cancelled in-flight HEARTBEAT request with correlation id 4172 due to node 2147483646 being disconnected (elapsed time since creation: 19305592ms, elapsed time since send: 19305592ms, request timeout: 30000ms)
+2026-04-17 19:46:36 [kafka-coordinator-heartbeat-thread | email-group] INFO  [] [] o.a.k.clients.FetchSessionHandler - [Consumer clientId=consumer-email-group-2, groupId=email-group] Error sending fetch request (sessionId=1775680211, epoch=22) to node 1:
+org.apache.kafka.common.errors.DisconnectException: null
+2026-04-17 19:46:36 [kafka-coordinator-heartbeat-thread | email-group] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Group coordinator localhost:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: null. isDisconnected: true. Rediscovery will be attempted.
+2026-04-17 19:46:37 [kafka-coordinator-heartbeat-thread | notification-group] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Cancelled in-flight METADATA request with correlation id 4174 due to node 1 being disconnected (elapsed time since creation: 0ms, elapsed time since send: 0ms, request timeout: 30000ms)
+2026-04-17 19:46:37 [kafka-coordinator-heartbeat-thread | notification-group] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Disconnecting from node 2147483646 due to request timeout.
+2026-04-17 19:46:37 [kafka-coordinator-heartbeat-thread | notification-group] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Cancelled in-flight HEARTBEAT request with correlation id 4173 due to node 2147483646 being disconnected (elapsed time since creation: 19305887ms, elapsed time since send: 19305887ms, request timeout: 30000ms)
+2026-04-17 19:46:37 [kafka-coordinator-heartbeat-thread | notification-group] INFO  [] [] o.a.k.clients.FetchSessionHandler - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Error sending fetch request (sessionId=1441558461, epoch=22) to node 1:
+org.apache.kafka.common.errors.DisconnectException: null
+2026-04-17 19:46:37 [kafka-coordinator-heartbeat-thread | notification-group] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Group coordinator localhost:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: null. isDisconnected: true. Rediscovery will be attempted.
+2026-04-17 19:46:38 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 19:46:38 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 19:46:39 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 19:46:48 [http-nio-8080-exec-7] WARN  [] [] com.promanage.util.JwtUtil - Invalid JWT: JWT expired at 2026-04-16T23:34:13Z. Current time: 2026-04-17T14:16:48Z, a difference of 52955245 milliseconds.  Allowed clock skew: 0 milliseconds.
+2026-04-17 19:46:48 [http-nio-8080-exec-8] WARN  [] [] com.promanage.util.JwtUtil - Invalid JWT: JWT expired at 2026-04-16T23:34:13Z. Current time: 2026-04-17T14:16:48Z, a difference of 52955305 milliseconds.  Allowed clock skew: 0 milliseconds.
+2026-04-17 19:46:51 [HikariPool-1 housekeeper] WARN  [] [] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9h48m16s208ms593µs800ns).
+2026-04-17 19:46:52 [kafka-producer-network-thread | promanage-producer-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Node 1 disconnected.
+2026-04-17 21:06:56 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Node 2147483646 disconnected.
+2026-04-17 21:06:56 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Node 2147483646 disconnected.
+2026-04-17 21:06:56 [kafka-coordinator-heartbeat-thread | notification-group] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Group coordinator localhost:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: true. Rediscovery will be attempted.
+2026-04-17 21:06:56 [kafka-coordinator-heartbeat-thread | email-group] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Group coordinator localhost:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: session timed out without receiving a heartbeat response. isDisconnected: false. Rediscovery will be attempted.
+2026-04-17 21:06:56 [kafka-coordinator-heartbeat-thread | email-group] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Requesting disconnect from last known coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:06:56 [kafka-producer-network-thread | promanage-producer-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Node 1 disconnected.
+2026-04-17 21:06:56 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:06:56 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:07:00 [http-nio-8080-exec-4] WARN  [] [] com.promanage.util.JwtUtil - Invalid JWT: JWT expired at 2026-04-17T15:16:49Z. Current time: 2026-04-17T15:37:00Z, a difference of 1211221 milliseconds.  Allowed clock skew: 0 milliseconds.
+2026-04-17 21:07:00 [http-nio-8080-exec-2] WARN  [] [] com.promanage.util.JwtUtil - Invalid JWT: JWT expired at 2026-04-17T15:16:49Z. Current time: 2026-04-17T15:37:00Z, a difference of 1211221 milliseconds.  Allowed clock skew: 0 milliseconds.
+2026-04-17 21:07:24 [HikariPool-1 housekeeper] WARN  [] [] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=10m33s270ms734µs400ns).
+2026-04-17 21:26:34 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Node 2147483646 disconnected.
+2026-04-17 21:26:34 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Node 2147483646 disconnected.
+2026-04-17 21:26:34 [kafka-coordinator-heartbeat-thread | notification-group] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Group coordinator localhost:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: true. Rediscovery will be attempted.
+2026-04-17 21:26:34 [kafka-coordinator-heartbeat-thread | email-group] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Group coordinator localhost:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: true. Rediscovery will be attempted.
+2026-04-17 21:26:34 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:26:34 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Group coordinator localhost:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+2026-04-17 21:26:34 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Requesting disconnect from last known coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:26:34 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:26:34 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:30:31 [kafka-coordinator-heartbeat-thread | notification-group] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Group coordinator localhost:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: session timed out without receiving a heartbeat response. isDisconnected: false. Rediscovery will be attempted.
+2026-04-17 21:30:31 [kafka-coordinator-heartbeat-thread | notification-group] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Requesting disconnect from last known coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:30:31 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Client requested disconnect from node 2147483646
+2026-04-17 21:30:31 [kafka-coordinator-heartbeat-thread | email-group] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Group coordinator localhost:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: session timed out without receiving a heartbeat response. isDisconnected: false. Rediscovery will be attempted.
+2026-04-17 21:30:31 [kafka-coordinator-heartbeat-thread | email-group] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Requesting disconnect from last known coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:30:31 [kafka-coordinator-heartbeat-thread | email-group] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Client requested disconnect from node 2147483646
+2026-04-17 21:30:31 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:30:31 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:30:51 [HikariPool-1 housekeeper] WARN  [] [] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=16m26s678ms4µs700ns).
+2026-04-17 21:30:53 [kafka-producer-network-thread | promanage-producer-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Node 1 disconnected.
+2026-04-17 21:35:18 [lettuce-eventExecutorLoop-5-1] INFO  [] [] i.l.core.protocol.ConnectionWatchdog - Reconnecting, last destination was localhost/127.0.0.1:6379
+2026-04-17 21:35:18 [lettuce-nioEventLoop-7-2] WARN  [] [] i.l.core.protocol.ConnectionWatchdog - Cannot reconnect to [localhost/<unresolved>:6379]: Connection closed prematurely
+io.lettuce.core.RedisConnectionException: Connection closed prematurely
+	at io.lettuce.core.protocol.RedisHandshakeHandler.channelInactive(RedisHandshakeHandler.java:91)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelInactive(AbstractChannelHandlerContext.java:303)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelInactive(AbstractChannelHandlerContext.java:281)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelInactive(AbstractChannelHandlerContext.java:274)
+	at io.netty.channel.ChannelInboundHandlerAdapter.channelInactive(ChannelInboundHandlerAdapter.java:81)
+	at io.lettuce.core.ChannelGroupListener.channelInactive(ChannelGroupListener.java:69)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelInactive(AbstractChannelHandlerContext.java:303)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelInactive(AbstractChannelHandlerContext.java:281)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelInactive(AbstractChannelHandlerContext.java:274)
+	at io.netty.channel.DefaultChannelPipeline$HeadContext.channelInactive(DefaultChannelPipeline.java:1402)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelInactive(AbstractChannelHandlerContext.java:301)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelInactive(AbstractChannelHandlerContext.java:281)
+	at io.netty.channel.DefaultChannelPipeline.fireChannelInactive(DefaultChannelPipeline.java:900)
+	at io.netty.channel.AbstractChannel$AbstractUnsafe$7.run(AbstractChannel.java:811)
+	at io.netty.util.concurrent.AbstractEventExecutor.runTask(AbstractEventExecutor.java:173)
+	at io.netty.util.concurrent.AbstractEventExecutor.safeExecute(AbstractEventExecutor.java:166)
+	at io.netty.util.concurrent.SingleThreadEventExecutor.runAllTasks(SingleThreadEventExecutor.java:469)
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:566)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:994)
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-04-17 21:35:19 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Node 1 disconnected.
+2026-04-17 21:35:19 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Node 1 disconnected.
+2026-04-17 21:35:19 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Cancelled in-flight FETCH request with correlation id 15705 due to node 1 being disconnected (elapsed time since creation: 460ms, elapsed time since send: 460ms, request timeout: 30000ms)
+2026-04-17 21:35:19 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Cancelled in-flight FETCH request with correlation id 15706 due to node 1 being disconnected (elapsed time since creation: 46ms, elapsed time since send: 46ms, request timeout: 30000ms)
+2026-04-17 21:35:19 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Node 2147483646 disconnected.
+2026-04-17 21:35:19 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.clients.FetchSessionHandler - [Consumer clientId=consumer-email-group-2, groupId=email-group] Error sending fetch request (sessionId=1926242049, epoch=9832) to node 1:
+org.apache.kafka.common.errors.DisconnectException: null
+2026-04-17 21:35:19 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.clients.FetchSessionHandler - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Error sending fetch request (sessionId=167808271, epoch=9830) to node 1:
+org.apache.kafka.common.errors.DisconnectException: null
+2026-04-17 21:35:19 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Group coordinator localhost:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: true. Rediscovery will be attempted.
+2026-04-17 21:35:19 [kafka-producer-network-thread | promanage-producer-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Node 1 disconnected.
+2026-04-17 21:35:19 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Node 2147483646 disconnected.
+2026-04-17 21:35:19 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Group coordinator localhost:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: true. Rediscovery will be attempted.
+2026-04-17 21:35:19 [kafka-producer-network-thread | promanage-producer-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Node 1 disconnected.
+2026-04-17 21:35:19 [kafka-producer-network-thread | promanage-producer-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Cancelled in-flight API_VERSIONS request with correlation id 65 due to node 1 being disconnected (elapsed time since creation: 11ms, elapsed time since send: 11ms, request timeout: 30000ms)
+2026-04-17 21:35:19 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Node 1 disconnected.
+2026-04-17 21:35:19 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Cancelled in-flight API_VERSIONS request with correlation id 15707 due to node 1 being disconnected (elapsed time since creation: 3ms, elapsed time since send: 3ms, request timeout: 30000ms)
+2026-04-17 21:35:19 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Node 1 disconnected.
+2026-04-17 21:35:19 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Cancelled in-flight API_VERSIONS request with correlation id 15706 due to node 1 being disconnected (elapsed time since creation: 3ms, elapsed time since send: 3ms, request timeout: 30000ms)
+2026-04-17 21:35:19 [kafka-producer-network-thread | promanage-producer-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Node 1 disconnected.
+2026-04-17 21:35:19 [kafka-producer-network-thread | promanage-producer-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Cancelled in-flight API_VERSIONS request with correlation id 66 due to node 1 being disconnected (elapsed time since creation: 6ms, elapsed time since send: 6ms, request timeout: 30000ms)
+2026-04-17 21:35:19 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Node 1 disconnected.
+2026-04-17 21:35:19 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Cancelled in-flight API_VERSIONS request with correlation id 15708 due to node 1 being disconnected (elapsed time since creation: 4ms, elapsed time since send: 4ms, request timeout: 30000ms)
+2026-04-17 21:35:19 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Node 1 disconnected.
+2026-04-17 21:35:19 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Cancelled in-flight API_VERSIONS request with correlation id 15707 due to node 1 being disconnected (elapsed time since creation: 3ms, elapsed time since send: 3ms, request timeout: 30000ms)
+2026-04-17 21:35:19 [kafka-producer-network-thread | promanage-producer-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Node 1 disconnected.
+2026-04-17 21:35:19 [kafka-producer-network-thread | promanage-producer-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Cancelled in-flight API_VERSIONS request with correlation id 67 due to node 1 being disconnected (elapsed time since creation: 3ms, elapsed time since send: 3ms, request timeout: 30000ms)
+2026-04-17 21:35:20 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Node 1 disconnected.
+2026-04-17 21:35:20 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Cancelled in-flight API_VERSIONS request with correlation id 15709 due to node 1 being disconnected (elapsed time since creation: 2ms, elapsed time since send: 2ms, request timeout: 30000ms)
+2026-04-17 21:35:20 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Node 1 disconnected.
+2026-04-17 21:35:20 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Cancelled in-flight API_VERSIONS request with correlation id 15708 due to node 1 being disconnected (elapsed time since creation: 4ms, elapsed time since send: 4ms, request timeout: 30000ms)
+2026-04-17 21:35:20 [kafka-producer-network-thread | promanage-producer-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Node 1 disconnected.
+2026-04-17 21:35:20 [kafka-producer-network-thread | promanage-producer-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Cancelled in-flight API_VERSIONS request with correlation id 68 due to node 1 being disconnected (elapsed time since creation: 5ms, elapsed time since send: 5ms, request timeout: 30000ms)
+2026-04-17 21:35:20 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Node 1 disconnected.
+2026-04-17 21:35:20 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Cancelled in-flight API_VERSIONS request with correlation id 15710 due to node 1 being disconnected (elapsed time since creation: 3ms, elapsed time since send: 3ms, request timeout: 30000ms)
+2026-04-17 21:35:20 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Node 1 disconnected.
+2026-04-17 21:35:20 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Cancelled in-flight API_VERSIONS request with correlation id 15709 due to node 1 being disconnected (elapsed time since creation: 4ms, elapsed time since send: 4ms, request timeout: 30000ms)
+2026-04-17 21:35:21 [kafka-producer-network-thread | promanage-producer-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Node 1 disconnected.
+2026-04-17 21:35:21 [kafka-producer-network-thread | promanage-producer-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Cancelled in-flight API_VERSIONS request with correlation id 69 due to node 1 being disconnected (elapsed time since creation: 6ms, elapsed time since send: 6ms, request timeout: 30000ms)
+2026-04-17 21:35:21 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Node 1 disconnected.
+2026-04-17 21:35:21 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Connection to node 1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2026-04-17 21:35:21 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Node 1 disconnected.
+2026-04-17 21:35:21 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Connection to node 1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2026-04-17 21:35:22 [kafka-producer-network-thread | promanage-producer-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Node 1 disconnected.
+2026-04-17 21:35:22 [kafka-producer-network-thread | promanage-producer-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Connection to node 1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2026-04-17 21:35:22 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Node 1 disconnected.
+2026-04-17 21:35:22 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Connection to node 1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2026-04-17 21:35:22 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Node 1 disconnected.
+2026-04-17 21:35:22 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Connection to node 1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2026-04-17 21:35:23 [kafka-producer-network-thread | promanage-producer-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Node 1 disconnected.
+2026-04-17 21:35:23 [kafka-producer-network-thread | promanage-producer-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Connection to node 1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2026-04-17 21:35:23 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Node 1 disconnected.
+2026-04-17 21:35:23 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Connection to node 1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2026-04-17 21:35:23 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Node 1 disconnected.
+2026-04-17 21:35:23 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Connection to node 1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2026-04-17 21:35:24 [kafka-producer-network-thread | promanage-producer-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Node 1 disconnected.
+2026-04-17 21:35:24 [kafka-producer-network-thread | promanage-producer-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Connection to node 1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2026-04-17 21:35:24 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Node 1 disconnected.
+2026-04-17 21:35:24 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Connection to node 1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2026-04-17 21:35:24 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Node 1 disconnected.
+2026-04-17 21:35:24 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Connection to node 1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2026-04-17 21:35:25 [kafka-producer-network-thread | promanage-producer-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Node 1 disconnected.
+2026-04-17 21:35:25 [kafka-producer-network-thread | promanage-producer-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Connection to node 1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2026-04-17 21:35:25 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Node 1 disconnected.
+2026-04-17 21:35:25 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Connection to node 1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2026-04-17 21:35:25 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Node 1 disconnected.
+2026-04-17 21:35:25 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Connection to node 1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2026-04-17 21:35:26 [kafka-producer-network-thread | promanage-producer-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Node 1 disconnected.
+2026-04-17 21:35:26 [kafka-producer-network-thread | promanage-producer-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Connection to node 1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2026-04-17 21:35:26 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Node 1 disconnected.
+2026-04-17 21:35:26 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Connection to node 1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2026-04-17 21:35:26 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Node 1 disconnected.
+2026-04-17 21:35:26 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Connection to node 1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2026-04-17 21:35:27 [kafka-producer-network-thread | promanage-producer-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Node 1 disconnected.
+2026-04-17 21:35:27 [kafka-producer-network-thread | promanage-producer-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Connection to node 1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2026-04-17 21:35:27 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Node 1 disconnected.
+2026-04-17 21:35:27 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Connection to node 1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2026-04-17 21:35:27 [lettuce-eventExecutorLoop-5-5] INFO  [] [] i.l.core.protocol.ConnectionWatchdog - Reconnecting, last destination was localhost/<unresolved>:6379
+2026-04-17 21:35:27 [lettuce-nioEventLoop-7-6] WARN  [] [] i.l.core.protocol.ConnectionWatchdog - Cannot reconnect to [localhost/<unresolved>:6379]: Connection refused: getsockopt: localhost/127.0.0.1:6379
+2026-04-17 21:35:27 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Node 1 disconnected.
+2026-04-17 21:35:27 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Connection to node 1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2026-04-17 21:35:28 [kafka-producer-network-thread | promanage-producer-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Node 1 disconnected.
+2026-04-17 21:35:28 [kafka-producer-network-thread | promanage-producer-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Connection to node 1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2026-04-17 21:35:28 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Node 1 disconnected.
+2026-04-17 21:35:28 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Connection to node 1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2026-04-17 21:35:28 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Node 1 disconnected.
+2026-04-17 21:35:28 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Connection to node 1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2026-04-17 21:35:29 [kafka-producer-network-thread | promanage-producer-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Node 1 disconnected.
+2026-04-17 21:35:29 [kafka-producer-network-thread | promanage-producer-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Connection to node 1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2026-04-17 21:35:29 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Node 1 disconnected.
+2026-04-17 21:35:29 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Connection to node 1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2026-04-17 21:35:29 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Node 1 disconnected.
+2026-04-17 21:35:29 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Connection to node 1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2026-04-17 21:35:30 [kafka-producer-network-thread | promanage-producer-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Node 1 disconnected.
+2026-04-17 21:35:30 [kafka-producer-network-thread | promanage-producer-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Connection to node 1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2026-04-17 21:35:30 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Node 1 disconnected.
+2026-04-17 21:35:30 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Connection to node 1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2026-04-17 21:35:30 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Node 1 disconnected.
+2026-04-17 21:35:30 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Connection to node 1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2026-04-17 21:35:31 [kafka-producer-network-thread | promanage-producer-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Node 1 disconnected.
+2026-04-17 21:35:31 [kafka-producer-network-thread | promanage-producer-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Connection to node 1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2026-04-17 21:35:31 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Node 1 disconnected.
+2026-04-17 21:35:31 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Connection to node 1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2026-04-17 21:35:31 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Node 1 disconnected.
+2026-04-17 21:35:31 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Connection to node 1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2026-04-17 21:35:32 [kafka-producer-network-thread | promanage-producer-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Node 1 disconnected.
+2026-04-17 21:35:32 [kafka-producer-network-thread | promanage-producer-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Connection to node 1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2026-04-17 21:35:32 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Node 1 disconnected.
+2026-04-17 21:35:32 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Connection to node 1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2026-04-17 21:35:32 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Node 1 disconnected.
+2026-04-17 21:35:32 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Connection to node 1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2026-04-17 21:35:33 [kafka-producer-network-thread | promanage-producer-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Node 1 disconnected.
+2026-04-17 21:35:33 [kafka-producer-network-thread | promanage-producer-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Connection to node 1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2026-04-17 21:35:33 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Node 1 disconnected.
+2026-04-17 21:35:33 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Connection to node 1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2026-04-17 21:35:33 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Node 1 disconnected.
+2026-04-17 21:35:33 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Connection to node 1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2026-04-17 21:35:34 [kafka-producer-network-thread | promanage-producer-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Node 1 disconnected.
+2026-04-17 21:35:34 [kafka-producer-network-thread | promanage-producer-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Connection to node 1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2026-04-17 21:35:34 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Node 1 disconnected.
+2026-04-17 21:35:34 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Connection to node 1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2026-04-17 21:35:34 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Node 1 disconnected.
+2026-04-17 21:35:34 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Connection to node 1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2026-04-17 21:35:35 [kafka-producer-network-thread | promanage-producer-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Node 1 disconnected.
+2026-04-17 21:35:35 [kafka-producer-network-thread | promanage-producer-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Connection to node 1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2026-04-17 21:35:35 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Node 1 disconnected.
+2026-04-17 21:35:35 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Connection to node 1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2026-04-17 21:35:35 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Node 1 disconnected.
+2026-04-17 21:35:35 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Connection to node 1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2026-04-17 21:35:36 [lettuce-eventExecutorLoop-5-6] INFO  [] [] i.l.core.protocol.ConnectionWatchdog - Reconnecting, last destination was localhost/<unresolved>:6379
+2026-04-17 21:35:36 [lettuce-nioEventLoop-7-7] WARN  [] [] i.l.core.protocol.ConnectionWatchdog - Cannot reconnect to [localhost/<unresolved>:6379]: Connection refused: getsockopt: localhost/127.0.0.1:6379
+2026-04-17 21:35:36 [kafka-producer-network-thread | promanage-producer-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Node 1 disconnected.
+2026-04-17 21:35:36 [kafka-producer-network-thread | promanage-producer-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Connection to node 1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2026-04-17 21:35:36 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Node 1 disconnected.
+2026-04-17 21:35:36 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Connection to node 1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2026-04-17 21:35:36 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Node 1 disconnected.
+2026-04-17 21:35:36 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Connection to node 1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2026-04-17 21:35:37 [kafka-producer-network-thread | promanage-producer-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Node 1 disconnected.
+2026-04-17 21:35:37 [kafka-producer-network-thread | promanage-producer-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Connection to node 1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2026-04-17 21:35:37 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Node 1 disconnected.
+2026-04-17 21:35:37 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Connection to node 1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2026-04-17 21:35:37 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Node 1 disconnected.
+2026-04-17 21:35:37 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Connection to node 1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2026-04-17 21:35:38 [kafka-producer-network-thread | promanage-producer-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Node 1 disconnected.
+2026-04-17 21:35:38 [kafka-producer-network-thread | promanage-producer-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Connection to node 1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2026-04-17 21:35:38 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Node 1 disconnected.
+2026-04-17 21:35:38 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Connection to node 1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2026-04-17 21:35:38 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Node 1 disconnected.
+2026-04-17 21:35:38 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Connection to node 1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2026-04-17 21:35:39 [kafka-producer-network-thread | promanage-producer-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Node 1 disconnected.
+2026-04-17 21:35:39 [kafka-producer-network-thread | promanage-producer-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Connection to node 1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2026-04-17 21:35:39 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Node 1 disconnected.
+2026-04-17 21:35:39 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Connection to node 1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2026-04-17 21:35:39 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Node 1 disconnected.
+2026-04-17 21:35:39 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Connection to node 1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2026-04-17 21:35:40 [kafka-producer-network-thread | promanage-producer-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Node 1 disconnected.
+2026-04-17 21:35:40 [kafka-producer-network-thread | promanage-producer-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Connection to node 1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2026-04-17 21:35:40 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Node 1 disconnected.
+2026-04-17 21:35:40 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Connection to node 1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2026-04-17 21:35:40 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Node 1 disconnected.
+2026-04-17 21:35:40 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Connection to node 1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2026-04-17 21:35:41 [kafka-producer-network-thread | promanage-producer-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Node 1 disconnected.
+2026-04-17 21:35:41 [kafka-producer-network-thread | promanage-producer-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Connection to node 1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2026-04-17 21:35:41 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Node 1 disconnected.
+2026-04-17 21:35:41 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Cancelled in-flight API_VERSIONS request with correlation id 15711 due to node 1 being disconnected (elapsed time since creation: 4ms, elapsed time since send: 4ms, request timeout: 30000ms)
+2026-04-17 21:35:42 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Node 1 disconnected.
+2026-04-17 21:35:42 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Cancelled in-flight API_VERSIONS request with correlation id 15710 due to node 1 being disconnected (elapsed time since creation: 4ms, elapsed time since send: 4ms, request timeout: 30000ms)
+2026-04-17 21:35:42 [kafka-producer-network-thread | promanage-producer-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Node 1 disconnected.
+2026-04-17 21:35:42 [kafka-producer-network-thread | promanage-producer-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Cancelled in-flight API_VERSIONS request with correlation id 70 due to node 1 being disconnected (elapsed time since creation: 70ms, elapsed time since send: 70ms, request timeout: 30000ms)
+2026-04-17 21:35:42 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Node 1 disconnected.
+2026-04-17 21:35:42 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Cancelled in-flight API_VERSIONS request with correlation id 15712 due to node 1 being disconnected (elapsed time since creation: 3ms, elapsed time since send: 3ms, request timeout: 30000ms)
+2026-04-17 21:35:43 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Node 1 disconnected.
+2026-04-17 21:35:43 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Cancelled in-flight API_VERSIONS request with correlation id 15711 due to node 1 being disconnected (elapsed time since creation: 3ms, elapsed time since send: 3ms, request timeout: 30000ms)
+2026-04-17 21:35:43 [kafka-producer-network-thread | promanage-producer-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Node 1 disconnected.
+2026-04-17 21:35:43 [kafka-producer-network-thread | promanage-producer-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Cancelled in-flight API_VERSIONS request with correlation id 71 due to node 1 being disconnected (elapsed time since creation: 2ms, elapsed time since send: 2ms, request timeout: 30000ms)
+2026-04-17 21:35:43 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Node 1 disconnected.
+2026-04-17 21:35:43 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Cancelled in-flight API_VERSIONS request with correlation id 15713 due to node 1 being disconnected (elapsed time since creation: 4ms, elapsed time since send: 4ms, request timeout: 30000ms)
+2026-04-17 21:35:44 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Node 1 disconnected.
+2026-04-17 21:35:44 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Cancelled in-flight API_VERSIONS request with correlation id 15712 due to node 1 being disconnected (elapsed time since creation: 2ms, elapsed time since send: 2ms, request timeout: 30000ms)
+2026-04-17 21:35:44 [kafka-producer-network-thread | promanage-producer-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Node 1 disconnected.
+2026-04-17 21:35:44 [kafka-producer-network-thread | promanage-producer-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Cancelled in-flight API_VERSIONS request with correlation id 72 due to node 1 being disconnected (elapsed time since creation: 10ms, elapsed time since send: 10ms, request timeout: 30000ms)
+2026-04-17 21:35:44 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Node 1 disconnected.
+2026-04-17 21:35:44 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Cancelled in-flight API_VERSIONS request with correlation id 15714 due to node 1 being disconnected (elapsed time since creation: 9ms, elapsed time since send: 9ms, request timeout: 30000ms)
+2026-04-17 21:35:45 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Node 1 disconnected.
+2026-04-17 21:35:45 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Cancelled in-flight API_VERSIONS request with correlation id 15713 due to node 1 being disconnected (elapsed time since creation: 2ms, elapsed time since send: 2ms, request timeout: 30000ms)
+2026-04-17 21:35:45 [kafka-producer-network-thread | promanage-producer-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Node 1 disconnected.
+2026-04-17 21:35:45 [kafka-producer-network-thread | promanage-producer-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Producer clientId=promanage-producer-1] Cancelled in-flight API_VERSIONS request with correlation id 73 due to node 1 being disconnected (elapsed time since creation: 2ms, elapsed time since send: 2ms, request timeout: 30000ms)
+2026-04-17 21:35:45 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Error while fetching metadata with correlation id 15716 : {issue-events=UNKNOWN_TOPIC_OR_PARTITION}
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] org.apache.kafka.clients.Metadata - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Resetting the last seen epoch of partition issue-events-0 to 0 since the associated topicId changed from null to lz9pWV14TrSJKnseyscTLQ
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Request joining group due to: cached metadata has changed from (version2: {issue-events=[NO_RACKS, NO_RACKS, NO_RACKS, NO_RACKS, NO_RACKS, NO_RACKS]}) at the beginning of the rebalance to (version31: {issue-events=[NO_RACKS]})
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerRebalanceListenerInvoker - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Revoke previously assigned partitions issue-events-0, issue-events-1, issue-events-2, issue-events-3, issue-events-4, issue-events-5
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.s.k.l.KafkaMessageListenerContainer - notification-group: partitions revoked: [issue-events-0, issue-events-1, issue-events-2, issue-events-3, issue-events-4, issue-events-5]
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] (Re-)joining group
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Error while fetching metadata with correlation id 15715 : {email-send=UNKNOWN_TOPIC_OR_PARTITION}
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Request joining group due to: cached metadata has changed from (version2: {email-send=[NO_RACKS, NO_RACKS, NO_RACKS]}) at the beginning of the rebalance to (version30: {email-send=[]})
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerRebalanceListenerInvoker - [Consumer clientId=consumer-email-group-2, groupId=email-group] Revoke previously assigned partitions email-send-0, email-send-1, email-send-2
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.s.k.l.KafkaMessageListenerContainer - email-group: partitions revoked: [email-send-0, email-send-1, email-send-2]
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] (Re-)joining group
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Attempt to heartbeat failed since coordinator localhost:9092 (id: 2147483646 rack: null) is either not started or not valid
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Group coordinator localhost:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Requesting disconnect from last known coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Client requested disconnect from node 2147483646
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Cancelled in-flight JOIN_GROUP request with correlation id 15723 due to node 2147483646 being disconnected (elapsed time since creation: 22ms, elapsed time since send: 13ms, request timeout: 305000ms)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Attempt to heartbeat failed since coordinator localhost:9092 (id: 2147483646 rack: null) is either not started or not valid
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Group coordinator localhost:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Requesting disconnect from last known coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Client requested disconnect from node 2147483646
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Cancelled in-flight JOIN_GROUP request with correlation id 15720 due to node 2147483646 being disconnected (elapsed time since creation: 23ms, elapsed time since send: 15ms, request timeout: 305000ms)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Group coordinator localhost:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Requesting disconnect from last known coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Group coordinator localhost:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Requesting disconnect from last known coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Error while fetching metadata with correlation id 15723 : {email-send=UNKNOWN_TOPIC_OR_PARTITION}
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Request joining group due to: rebalance failed due to 'null' (DisconnectException)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] (Re-)joining group
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Request joining group due to: rebalance failed due to 'null' (DisconnectException)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] (Re-)joining group
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Group coordinator localhost:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Requesting disconnect from last known coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=27, memberId='consumer-email-group-2-70f7fa51-7420-4eca-97e8-22fba674add5', protocol='range'}
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Client requested disconnect from node 2147483646
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Group coordinator localhost:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Requesting disconnect from last known coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Group coordinator localhost:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Requesting disconnect from last known coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=13, memberId='consumer-notification-group-1-46a1dec7-843f-4f1a-9a20-20c39b3e77cb', protocol='range'}
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Client requested disconnect from node 2147483646
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Group coordinator localhost:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Requesting disconnect from last known coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] (Re-)joining group
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Group coordinator localhost:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Requesting disconnect from last known coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=13, memberId='consumer-notification-group-1-46a1dec7-843f-4f1a-9a20-20c39b3e77cb', protocol='range'}
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Client requested disconnect from node 2147483646
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Group coordinator localhost:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Requesting disconnect from last known coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] (Re-)joining group
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Group coordinator localhost:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Requesting disconnect from last known coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=27, memberId='consumer-email-group-2-70f7fa51-7420-4eca-97e8-22fba674add5', protocol='range'}
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Client requested disconnect from node 2147483646
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Error while fetching metadata with correlation id 15730 : {email-send=UNKNOWN_TOPIC_OR_PARTITION}
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Group coordinator localhost:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Requesting disconnect from last known coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] (Re-)joining group
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Group coordinator localhost:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Requesting disconnect from last known coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=27, memberId='consumer-email-group-2-70f7fa51-7420-4eca-97e8-22fba674add5', protocol='range'}
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Client requested disconnect from node 2147483646
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Group coordinator localhost:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Requesting disconnect from last known coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] (Re-)joining group
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Group coordinator localhost:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Requesting disconnect from last known coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=13, memberId='consumer-notification-group-1-46a1dec7-843f-4f1a-9a20-20c39b3e77cb', protocol='range'}
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Client requested disconnect from node 2147483646
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Group coordinator localhost:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Requesting disconnect from last known coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] (Re-)joining group
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Group coordinator localhost:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Requesting disconnect from last known coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=27, memberId='consumer-email-group-2-70f7fa51-7420-4eca-97e8-22fba674add5', protocol='range'}
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Client requested disconnect from node 2147483646
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Group coordinator localhost:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Requesting disconnect from last known coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] (Re-)joining group
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Group coordinator localhost:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Requesting disconnect from last known coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=13, memberId='consumer-notification-group-1-46a1dec7-843f-4f1a-9a20-20c39b3e77cb', protocol='range'}
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Client requested disconnect from node 2147483646
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Group coordinator localhost:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Requesting disconnect from last known coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] (Re-)joining group
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Group coordinator localhost:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Requesting disconnect from last known coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=27, memberId='consumer-email-group-2-70f7fa51-7420-4eca-97e8-22fba674add5', protocol='range'}
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Client requested disconnect from node 2147483646
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Group coordinator localhost:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Requesting disconnect from last known coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] (Re-)joining group
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Group coordinator localhost:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Requesting disconnect from last known coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=13, memberId='consumer-notification-group-1-46a1dec7-843f-4f1a-9a20-20c39b3e77cb', protocol='range'}
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Client requested disconnect from node 2147483646
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Group coordinator localhost:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Requesting disconnect from last known coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] WARN  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Error while fetching metadata with correlation id 15745 : {email-send=UNKNOWN_TOPIC_OR_PARTITION}
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] (Re-)joining group
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Group coordinator localhost:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Requesting disconnect from last known coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=27, memberId='consumer-email-group-2-70f7fa51-7420-4eca-97e8-22fba674add5', protocol='range'}
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Client requested disconnect from node 2147483646
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Group coordinator localhost:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Requesting disconnect from last known coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] (Re-)joining group
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Group coordinator localhost:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Requesting disconnect from last known coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=13, memberId='consumer-notification-group-1-46a1dec7-843f-4f1a-9a20-20c39b3e77cb', protocol='range'}
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Client requested disconnect from node 2147483646
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Group coordinator localhost:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Requesting disconnect from last known coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] (Re-)joining group
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Group coordinator localhost:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Requesting disconnect from last known coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=27, memberId='consumer-email-group-2-70f7fa51-7420-4eca-97e8-22fba674add5', protocol='range'}
+2026-04-17 21:35:46 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Client requested disconnect from node 2147483646
+2026-04-17 21:35:47 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:35:47 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Group coordinator localhost:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+2026-04-17 21:35:47 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Requesting disconnect from last known coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:35:47 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:35:47 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+2026-04-17 21:35:47 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] (Re-)joining group
+2026-04-17 21:35:47 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] JoinGroup failed: The coordinator is not aware of this member. Need to re-join the group. Sent generation was Generation{generationId=13, memberId='consumer-notification-group-1-46a1dec7-843f-4f1a-9a20-20c39b3e77cb', protocol='range'}
+2026-04-17 21:35:47 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Resetting generation and member id due to: encountered UNKNOWN_MEMBER_ID from JOIN_GROUP response
+2026-04-17 21:35:47 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Request joining group due to: encountered UNKNOWN_MEMBER_ID from JOIN_GROUP response
+2026-04-17 21:35:47 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Request joining group due to: rebalance failed due to 'The coordinator is not aware of this member.' (UnknownMemberIdException)
+2026-04-17 21:35:47 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] (Re-)joining group
+2026-04-17 21:35:47 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Request joining group due to: need to re-join with the given member-id: consumer-notification-group-1-d56fe736-c7a9-4121-ba3c-eb47f216fa65
+2026-04-17 21:35:47 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] (Re-)joining group
+2026-04-17 21:35:47 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 21:35:47 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+2026-04-17 21:35:47 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] (Re-)joining group
+2026-04-17 21:35:47 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] JoinGroup failed: The coordinator is not aware of this member. Need to re-join the group. Sent generation was Generation{generationId=27, memberId='consumer-email-group-2-70f7fa51-7420-4eca-97e8-22fba674add5', protocol='range'}
+2026-04-17 21:35:47 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Resetting generation and member id due to: encountered UNKNOWN_MEMBER_ID from JOIN_GROUP response
+2026-04-17 21:35:47 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Request joining group due to: encountered UNKNOWN_MEMBER_ID from JOIN_GROUP response
+2026-04-17 21:35:47 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Request joining group due to: rebalance failed due to 'The coordinator is not aware of this member.' (UnknownMemberIdException)
+2026-04-17 21:35:47 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] (Re-)joining group
+2026-04-17 21:35:47 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Request joining group due to: need to re-join with the given member-id: consumer-email-group-2-5b44dfcf-f6e7-4d6b-ae32-a4bef02438df
+2026-04-17 21:35:47 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] (Re-)joining group
+2026-04-17 21:35:47 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] org.apache.kafka.clients.Metadata - [Consumer clientId=consumer-email-group-2, groupId=email-group] Resetting the last seen epoch of partition email-send-0 to 0 since the associated topicId changed from null to k2B1qYKvRbSaoH1fznuo4A
+2026-04-17 21:35:50 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Successfully joined group with generation Generation{generationId=1, memberId='consumer-notification-group-1-d56fe736-c7a9-4121-ba3c-eb47f216fa65', protocol='range'}
+2026-04-17 21:35:50 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Finished assignment for group at generation 1: {consumer-notification-group-1-d56fe736-c7a9-4121-ba3c-eb47f216fa65=Assignment(partitions=[issue-events-0])}
+2026-04-17 21:35:50 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Successfully synced group in generation Generation{generationId=1, memberId='consumer-notification-group-1-d56fe736-c7a9-4121-ba3c-eb47f216fa65', protocol='range'}
+2026-04-17 21:35:50 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Notifying assignor about the new Assignment(partitions=[issue-events-0])
+2026-04-17 21:35:50 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerRebalanceListenerInvoker - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Adding newly assigned partitions: issue-events-0
+2026-04-17 21:35:50 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Found no committed offset for partition issue-events-0
+2026-04-17 21:35:50 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.SubscriptionState - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Resetting offset for partition issue-events-0 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:9092 (id: 1 rack: null)], epoch=0}}.
+2026-04-17 21:35:50 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.s.k.l.KafkaMessageListenerContainer - notification-group: partitions assigned: [issue-events-0]
+2026-04-17 21:35:50 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Successfully joined group with generation Generation{generationId=1, memberId='consumer-email-group-2-5b44dfcf-f6e7-4d6b-ae32-a4bef02438df', protocol='range'}
+2026-04-17 21:35:50 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Finished assignment for group at generation 1: {consumer-email-group-2-5b44dfcf-f6e7-4d6b-ae32-a4bef02438df=Assignment(partitions=[email-send-0])}
+2026-04-17 21:35:50 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Successfully synced group in generation Generation{generationId=1, memberId='consumer-email-group-2-5b44dfcf-f6e7-4d6b-ae32-a4bef02438df', protocol='range'}
+2026-04-17 21:35:50 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Notifying assignor about the new Assignment(partitions=[email-send-0])
+2026-04-17 21:35:50 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerRebalanceListenerInvoker - [Consumer clientId=consumer-email-group-2, groupId=email-group] Adding newly assigned partitions: email-send-0
+2026-04-17 21:35:50 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Found no committed offset for partition email-send-0
+2026-04-17 21:35:50 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.SubscriptionState - [Consumer clientId=consumer-email-group-2, groupId=email-group] Resetting offset for partition email-send-0 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:9092 (id: 1 rack: null)], epoch=0}}.
+2026-04-17 21:35:50 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.s.k.l.KafkaMessageListenerContainer - email-group: partitions assigned: [email-send-0]
+2026-04-17 21:35:50 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.clients.FetchSessionHandler - [Consumer clientId=consumer-email-group-2, groupId=email-group] Node 1 was unable to process the fetch request with (sessionId=244514357, epoch=2): FETCH_SESSION_TOPIC_ID_ERROR.
+2026-04-17 21:35:52 [lettuce-eventExecutorLoop-5-7] INFO  [] [] i.l.core.protocol.ConnectionWatchdog - Reconnecting, last destination was localhost/<unresolved>:6379
+2026-04-17 21:35:52 [lettuce-nioEventLoop-7-8] INFO  [] [] i.l.c.protocol.ReconnectionHandler - Reconnected to localhost/<unresolved>:6379
+2026-04-17 22:07:14 [kafka-coordinator-heartbeat-thread | notification-group] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Group coordinator localhost:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: session timed out without receiving a heartbeat response. isDisconnected: false. Rediscovery will be attempted.
+2026-04-17 22:07:14 [kafka-coordinator-heartbeat-thread | notification-group] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Requesting disconnect from last known coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 22:07:14 [kafka-coordinator-heartbeat-thread | notification-group] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Client requested disconnect from node 2147483646
+2026-04-17 22:07:14 [kafka-coordinator-heartbeat-thread | email-group] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Group coordinator localhost:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: session timed out without receiving a heartbeat response. isDisconnected: false. Rediscovery will be attempted.
+2026-04-17 22:07:14 [kafka-coordinator-heartbeat-thread | email-group] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Requesting disconnect from last known coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 22:07:14 [kafka-coordinator-heartbeat-thread | email-group] INFO  [] [] o.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-email-group-2, groupId=email-group] Client requested disconnect from node 2147483646
+2026-04-17 22:07:14 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 22:07:14 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Group coordinator localhost:9092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+2026-04-17 22:07:14 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Requesting disconnect from last known coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 22:07:14 [org.springframework.kafka.KafkaListenerEndpointContainer#1-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-email-group-2, groupId=email-group] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 22:07:14 [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] INFO  [] [] o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-notification-group-1, groupId=notification-group] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-04-17 22:07:28 [HikariPool-1 housekeeper] WARN  [] [] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=3m7s261ms749µs999ns).

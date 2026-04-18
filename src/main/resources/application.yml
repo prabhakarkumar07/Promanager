@@ -1,0 +1,169 @@
+spring:
+  application:
+    name: promanage
+
+  profiles:
+    active: dev
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/promanage
+    username: ${DB_USER:postgres}
+    password: ${DB_PASS:admin123}
+    driver-class-name: org.postgresql.Driver
+    hikari:
+      maximum-pool-size: 20
+      minimum-idle: 5
+      connection-timeout: 30000
+      idle-timeout: 600000
+      max-lifetime: 1800000
+      validation-timeout: 5000
+      leak-detection-threshold: 20000
+
+  sql:
+    init:
+      mode: always
+      continue-on-error: true
+
+  jpa:
+    hibernate:
+      ddl-auto: validate   # 👉 use 'validate' in production
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: false
+        jdbc:
+          batch_size: 50
+          order_inserts: true
+          order_updates: true
+        jdbc.time_zone: UTC
+
+  flyway:
+    enabled: false   # 👉 enable later for production migrations
+    baseline-on-migrate: true
+    mixed: true 
+
+  devtools:
+    restart:
+      enabled: false
+
+  data:
+    redis:
+      host: ${REDIS_HOST:localhost}
+      port: ${REDIS_PORT:6379}
+      repositories:
+        enabled: false   # ✅ FIX for Redis warnings
+
+  kafka:
+    bootstrap-servers: ${KAFKA_SERVERS:localhost:9092}
+
+    producer:
+      key-serializer: org.apache.kafka.common.serialization.StringSerializer
+      value-serializer: org.springframework.kafka.support.serializer.JsonSerializer
+      acks: all
+      retries: 3
+
+    consumer:
+      group-id: issue-tracker-group
+      key-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+
+      # ✅ FIXED HERE
+      value-deserializer: org.springframework.kafka.support.serializer.JsonDeserializer
+
+      auto-offset-reset: earliest
+      enable-auto-commit: false
+
+      properties:
+        spring.json.trusted.packages: "*"
+
+      # ✅ VERY IMPORTANT (map JSON → your class)
+      spring.json.value.default.type: com.promanage.event.UserRegisteredEvent
+
+  mail:
+    host: ${MAIL_HOST:smtp.gmail.com}
+    port: ${MAIL_PORT:587}
+    username: ${MAIL_USER:promanageinfos@gmail.com}
+    password: ${MAIL_PASS:hdxvmynpszlzewqp}
+    properties:
+      mail.smtp.auth: true
+      mail.smtp.starttls.enable: true
+
+  cache:
+    type: redis
+
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 50MB
+
+app:
+  jwt:
+    secret: ${JWT_SECRET:ThisIsAVeryLongSecretKeyForJWTTokenGeneration123456}   # 🔥 never hardcode in production
+    expiration-ms: 3600000
+    refresh-expiration-ms: 604800000
+
+  minio:
+    endpoint: ${MINIO_ENDPOINT:http://localhost:9000}
+    access-key: ${MINIO_ACCESS:minioadmin}
+    secret-key: ${MINIO_SECRET:minioadmin}
+    bucket: ${MINIO_BUCKET:attachments}
+
+  multi-tenancy:
+    strategy: DISCRIMINATOR
+    default-tenant: public
+
+  rate-limiting:
+    enabled: false
+    auth-endpoints:
+      capacity: 50
+      refill-tokens: 50
+      refill-duration-seconds: 60
+    api-endpoints:
+      capacity: 1000
+      refill-tokens: 1000
+      refill-duration-seconds: 1
+
+  audit:
+    enabled: true
+
+  oauth:
+    github:
+      client-id: ${GITHUB_CLIENT_ID:}
+      client-secret: ${GITHUB_CLIENT_SECRET:}
+
+  pagination:
+    default-page-size: 20
+    max-page-size: 100
+
+springdoc:
+  api-docs:
+    path: /api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+    operationsSorter: method
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics,prometheus
+  prometheus:
+    metrics:
+      export:
+        enabled: true
+
+logging:
+  file:
+    name: logs/promanage.log
+  level:
+    com.promanage: INFO
+    org.springframework.security: WARN
+    org.hibernate.SQL: WARN
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level [%X{tenantId}] [%X{requestId}] %logger{36} - %msg%n"
+    file: "%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level [%X{tenantId}] [%X{requestId}] %logger{36} - %msg%n"
+  logback:
+    rollingpolicy:
+      file-name-pattern: logs/promanage-%d{yyyy-MM-dd}.%i.log
+      max-file-size: 10MB
+      max-history: 30
+      total-size-cap: 1GB
